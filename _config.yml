@@ -69,8 +69,8 @@ author:
  #twitter: jktboston   # eg. daattali
   reddit: yourname    # eg. daattali
   google-plus: +yourname   # eg. +DeanAttali or 109424658772469020925
-  google-scholar: "https://scholar.google.com/citations?user=RzPsXMQAAAAJ&hl=en"
-  linkedin: jktboston  # eg. daattali
+  #google-scholar: "https://scholar.google.com/citations?user=RzPsXMQAAAAJ&hl=en"
+  #linkedin: jktboston  # eg. daattali
   xing: yourname      # eg. daattali
   stackoverflow: yourlink  # eg. "3943160/daattali"
   snapchat: yourname  # eg. daattali
@@ -89,7 +89,7 @@ footer-links-active:
   email: true
   twitter: false
   google-plus: false
-  google-scholar: true
+  google-scholar: false
   github: false
   reddit: false
   linkedin: false
@@ -110,7 +110,7 @@ share-links-active:
   facebook: false
   google: false
   linkedin: false
-  google-scholar: true
+  google-scholar: false
 
 # How to display the link to the website in the footer
 # Remove this if you don't want a link in the footer
@@ -146,7 +146,7 @@ highlighter: rouge
 permalink: /:year-:month-:day-:title/
 paginate: 5
 
-# google_analytics: UA-111887423-1
+ google_analytics: G-QB84E09WDE
 
 
 kramdown:
