@@ -124,7 +124,7 @@ url-pretty: "nikikalafhughes.com"  # eg. "deanattali.com/beautiful-jekyll"
 google_analytics: G-QB84E09WDE
 
 # Google Tag Manager ID
-#gtm: ""
+gtm: GTM-5DHZDRNG
 
 # Facebook App ID
 # fb_app_id: ""
