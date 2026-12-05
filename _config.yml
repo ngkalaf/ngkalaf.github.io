@@ -121,7 +121,7 @@ url-pretty: "nikikalafhughes.com"  # eg. "deanattali.com/beautiful-jekyll"
 #disqus: ""
 
 # Fill in your Google Analytics ID to track your website using GA
-#google_analytics: ""
+google_analytics: G-QB84E09WDE
 
 # Google Tag Manager ID
 #gtm: ""
@@ -146,7 +146,7 @@ highlighter: rouge
 permalink: /:year-:month-:day-:title/
 paginate: 5
 
- google_analytics: GTM-5DHZDRNG
+ google_analytics: G-QB84E09WDE
 
 
 kramdown:
